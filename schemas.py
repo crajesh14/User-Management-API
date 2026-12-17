@@ -30,7 +30,6 @@ class UserStatus(BaseModel):
 
     status: Literal["active", "inactive"]
 
-if __name__ == "__main__":
 
     user = UserCreate(
         first_name="Rajesh",
